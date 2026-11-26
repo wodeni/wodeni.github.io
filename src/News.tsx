@@ -7,6 +7,17 @@ interface News {
 
 const news: News[] = [
   {
+    time: new Date("2026-11-26"),
+    msg: (
+      <>
+        <A href="https://arxiv.org/abs/2608.25117">
+          Teaching Geometric Proof with Tech: Pitfalls and Possibilities
+        </A>{" "}
+        was accepted to the International Journal of Human Computer Interaction!
+      </>
+    ),
+  },
+  {
     time: new Date("2026-07-17"),
     msg: (
       <>
@@ -19,6 +30,10 @@ const news: News[] = [
         , an agent harness exceeding 99% on ARC-AGI-3 public set.
       </>
     ),
+  },
+  {
+    time: new Date(2026, 6, 1),
+    msg: "Wrapped up at Brilliant to work on something new.",
   },
   {
     time: new Date("2026-05-29"),

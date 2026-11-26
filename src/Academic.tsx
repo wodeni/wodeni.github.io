@@ -20,6 +20,7 @@ import {
   FaTwitter,
   FaRegFilePdf,
   FaRegPlayCircle,
+  FaGlobe,
 } from "react-icons/fa";
 import { BiSlideshow } from "react-icons/bi";
 import { BsBookmarkCheck } from "react-icons/bs";
@@ -118,7 +119,7 @@ export const Copy = ({
   );
 };
 
-const PubMeta = ({ pdf, talk, slides, bibtex }: Paper) => (
+const PubMeta = ({ pdf, project, talk, slides, bibtex }: Paper) => (
   <div className="flex gap-2">
     {bibtex && (
       <div className="flex items-center gap-0.5">
@@ -130,6 +131,12 @@ const PubMeta = ({ pdf, talk, slides, bibtex }: Paper) => (
       <div className="flex items-center gap-0.5">
         <FaRegFilePdf />
         <A href={pdf}>pdf</A>
+      </div>
+    )}
+    {project && (
+      <div className="flex items-center gap-0.5">
+        <FaGlobe />
+        <A href={project}>project</A>
       </div>
     )}
     {talk && (

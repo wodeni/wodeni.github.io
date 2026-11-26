@@ -14,6 +14,7 @@ interface PaperMeta {
   type: PaperType;
   icon?: string;
   pdf?: string;
+  project?: string;
   talk?: string;
   slides?: string;
   coauthors?: string[];
@@ -38,6 +39,16 @@ const entries: Papers = {
     type: "thesis",
     pdf: new URL("/assets/nimo-dissertation.pdf", import.meta.url).href,
     talk: "https://youtu.be/gVZJc7_0T14?si=tyN741CBUqDtCa3r",
+  },
+  "schema-2026": {
+    type: "preprint",
+    pdf: "https://arxiv.org/pdf/2609.39140",
+    project: "https://schema-harness.github.io/",
+    seriesDisplayName: "arXiv preprint, 2026",
+  },
+  "geometric-proof-2026": {
+    type: "journal",
+    pdf: "https://arxiv.org/pdf/2608.25117",
   },
   "edgeworth-2024": {
     type: "conference",
@@ -101,9 +112,8 @@ const getVenue = (type: PaperType, entry: BibEntry): string => {
     case "conference":
       return normalizeFieldValue(entry.getField("booktitle")!) as string;
     case "journal":
-      return normalizeFieldValue(entry.getField("journal")!) as string;
     case "preprint":
-      throw new Error("cannot get venue for preprint");
+      return normalizeFieldValue(entry.getField("journal")!) as string;
     case "thesis":
       return "Ph.D. Dissertation";
   }
