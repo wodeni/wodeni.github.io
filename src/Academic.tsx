@@ -277,7 +277,7 @@ const GitHub = () => (
 
 const CV = () => (
   <IconLink
-    url="http://wodenimoni.com/nimo-markdown-cv/"
+    url="/nimo-markdown-cv/"
     icon={
       <span className="font-extralight leading-5 text-icon top-[-4px] left-[-3px] relative">
         CV

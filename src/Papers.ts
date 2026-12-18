@@ -40,11 +40,10 @@ const entries: Papers = {
     pdf: new URL("/assets/nimo-dissertation.pdf", import.meta.url).href,
     talk: "https://youtu.be/gVZJc7_0T14?si=tyN741CBUqDtCa3r",
   },
-  "schema-2026": {
-    type: "preprint",
+  "schema-2027": {
+    type: "conference",
     pdf: "https://arxiv.org/pdf/2609.39140",
     project: "https://schema-harness.github.io/",
-    seriesDisplayName: "arXiv preprint, 2026",
   },
   "geometric-proof-2026": {
     type: "journal",

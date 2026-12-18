@@ -7,6 +7,15 @@ interface News {
 
 const news: News[] = [
   {
+    time: new Date("2026-12-18"),
+    msg: (
+      <>
+        <A href="https://schema-harness.github.io/">Schema</A> was accepted to
+        ICLR 2027!
+      </>
+    ),
+  },
+  {
     time: new Date("2026-11-26"),
     msg: (
       <>
